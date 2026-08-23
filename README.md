@@ -83,3 +83,11 @@ Verified: an 11-slide deck renders as 11 pages at exactly 841.92 × 473.04 pt.
 ## Licence
 
 MIT.
+
+---
+
+## Gabriel Tools + Code
+
+Part of Gabriel García Alonso's public tool/product ecosystem. Browse the master catalog for related audio tools, repositories, Hologram People soundware, and services:
+
+[Gabriel Tools + Code](https://gabriel-tools-and-code.notgabriels960914.chatgpt.site/)
